@@ -1,69 +1,103 @@
-# React + TypeScript + Vite
+# 🚀 User Feedback Application (Full Stack MERN)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-stack web application that allows users to share, manage, and interact with feedback and video content. Built with a modern MERN stack, this project demonstrates scalable API design, authentication, and responsive UI development.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🛠 Tech Stack
 
-## Expanding the ESLint configuration
+**Frontend**
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+* React.js (Hooks, Context API, React Router)
+* HTML5, CSS3
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+**Backend**
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+* Node.js
+* Express.js
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+**Database**
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+* MongoDB
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+**Tools**
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+* Git, GitHub, Postman
+
+---
+
+## ✨ Features
+
+* User authentication (Admin & User roles)
+* Create, update, delete feedback/videos
+* Like, comment, and view tracking system
+* Role-based access control (Admin-only delete)
+* RESTful API architecture
+* Responsive UI across devices
+
+---
+
+## 🔗 API Design
+
+* RESTful APIs built using Express.js
+* CRUD operations for:
+
+  * Users
+  * Feedback/Videos
+  * Comments & Likes
+
+Example endpoints:
+
+GET /api/videos
+POST /api/videos
+PUT /api/videos/:id
+DELETE /api/videos/:id
+
+---
+
+## 🔐 Authentication & Security
+
+* Role-based access (Admin/User)
+* Protected routes for sensitive operations
+* Input validation and error handling
+
+---
+
+## 📦 Project Structure
+
+/client → React frontend
+/server → Node.js backend
+/models → MongoDB schemas
+/routes → API routes
+/controllers → Business logic
+
+---
+
+## 🚀 Future Improvements
+
+* Deploy application using AWS / Render / Vercel
+* Add JWT authentication
+* Implement GraphQL APIs
+* Add Docker containerization
+* Add CI/CD pipeline
+
+---
+
+## 📷 Screenshots
+
+(Add screenshots here)
+
+---
+
+## 💡 What I Learned
+
+* Designing scalable REST APIs
+* Managing full-stack data flow
+* Implementing role-based authentication
+* Optimizing frontend performance
+
+---
+
+## 🔗 GitHub Repository
+
+👉 https://github.com/NagaLakshmi44/user-feedback-app
